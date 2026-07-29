@@ -1,0 +1,12 @@
+:root{
+--navy:#072736;--navy-deep:#031923;--navy-ink:#0a1f2b;
+--amber-dark:#ae6e1b;--amber:#df8f1d;
+--green:#008560;--mint:#8bffd0;
+--blue-digital:#1479c9;
+--white:#ffffff;--off-white:#f7f9f8;--gray-100:#eef2f3;--gray-300:#d3dade;--gray-400:#a6b1b5;--gray-700:#4c5a60;--ink:#101a1f;
+--color-brand-primary:var(--navy);--color-brand-primary-dark:var(--navy-deep);--color-brand-green:var(--green);--color-brand-gold:var(--amber);--color-brand-blue:var(--blue-digital);
+--color-background-default:var(--white);--color-background-subtle:var(--off-white);--color-background-dark:var(--navy);
+--color-text-primary:var(--navy);--color-text-secondary:var(--gray-700);--color-text-muted:var(--gray-400);--color-text-inverse:var(--white);
+--color-success:var(--green);--color-warning:var(--amber);--color-error:#c84a45;--color-info:var(--blue-digital);
+--color-border:var(--gray-300);
+}

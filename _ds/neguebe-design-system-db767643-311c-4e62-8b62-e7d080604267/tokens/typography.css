@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+:root{
+--font-display:'Poppins',sans-serif;--font-heading:'Poppins',sans-serif;--font-body:'Inter',sans-serif;--font-caption:'Inter',sans-serif;
+--size-display:64px;--lh-display:68px;--weight-display:800;
+--size-h1:48px;--lh-h1:56px;--weight-h1:700;
+--size-h2:40px;--lh-h2:48px;--weight-h2:700;
+--size-h3:32px;--lh-h3:40px;--weight-h3:700;
+--size-h4:24px;--lh-h4:32px;--weight-h4:700;
+--size-h5:20px;--lh-h5:28px;--weight-h5:600;
+--size-body-lg:20px;--lh-body-lg:30px;
+--size-body:16px;--lh-body:24px;
+--size-small:14px;--lh-small:20px;
+--size-caption:12px;--lh-caption:16px;--weight-caption:500;
+}
